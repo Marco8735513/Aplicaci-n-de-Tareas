@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+
+        <div class="contenedor-barraBusqueda">
+
+            <label for="">Busca tus tareas</label>
+            <div class="barraBusqueda--diseño">
+
+                <input id="search" class="input-text" type="text">
+
+            </div>
+
+        </div>
+
+
+        <div class="contenedor-form">
+
+
+            <h1>Lista de Tareas</h1>
+
+            <form action="">
+
+                <input class="input-text" type="text" maxlength="40">
+
+                <button class="input-submit"><img src="./add.png" alt="agregar"></button>
+
+            </form>
+
+            <div class="li-container">
+
+                <ul></ul>
+
+            </div>
+
+            <div class="empty">
+
+                <p>No tienes tareas pendientes</p>
+
+            </div>
+
+        </div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <h2 id="modal-title"></h2>
+                <textarea id="modal-textarea" placeholder="Agrega más información..."></textarea>
+                <button id="modal-close">Cerrar</button>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content">
+            <p>¿Estás seguro de que quieres eliminar esta tarea?</p>
+            <button id="confirm-delete">Eliminar</button>
+            <button id="cancel-delete">Cancelar</button>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+
+
+
+</body>
+
+</html>
